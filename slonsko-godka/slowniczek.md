@@ -120,6 +120,7 @@
 - 2026-12-26: "zaonaczony" ("takie zaonaczony piznyciy hakom") – chyba: zrobiony z zamachem, po fachowymu (do potwierdzenia, spytany)
 - 2026-12-26: "podlaczylech" – podłączyłem (wzór -łem → -łech, jak wylaczylech); "je lepszo" – jest lepsza
 - 2026-12-26: "dopicuj" / "dopicować" – dopracuj, zrób na picuś-glancuś ("dopicuj model grubiorza"); "bajery" – ozdoby, efekty ("z szaderami i innymi takiymi bajerami"); "takiymi" – takimi; "bardzi" – bardziej (potwierdzone, jego forma)
+- 2026-12-26: "pudzie" – pójdzie, da się ("pudzie takie co na telefonie?" = czy coś takiego pójdzie na telefonie); "takie co" – coś takiego
 
 ## Niy używać
 - 2026-10-21: angielskie statusy i podsumowania w czacie ("The fix is back…", "Checking…") – "jak ciul angielski"; jak raz pado "po polsku", to i tak godka, niy angielski ani gorolski

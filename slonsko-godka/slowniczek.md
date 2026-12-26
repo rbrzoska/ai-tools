@@ -116,6 +116,9 @@
 - 2026-11-11: "ostow" – zostaw ("dobra, ostow"); "ogarnymy" – ogarniemy ("jutro ogarnymy"; wzór -niemy → -nymy, do potwierdzenia); "umiołech" – umiałem/mogłem ("niy umiołech nic widzieć"); "uspoł" – uśpił ("jo go uspoł")
 - 2026-12-26: "nazod" – z powrotem ("jak wroca nazod" = jak wrócę); "znikom" – znikam, idę (1. os.); "bydymy" – będziemy; "dzialej" – działaj (aj → ej)
 - 2026-12-26: "dol" – dał / dałem ("jo specjalnie sie dol zlapac" = specjalnie dałem się złapać; -ał → -oł, przy "jo" bez końcówki -ech)
+- 2026-12-26: "naszykuj" – przygotuj; "piznyć" / "piznyciy" (jego forma, niy "piznyci") – walnąć / walnięcie ("piznyciy hakom"); "hak" – kilof (narzędnik: hakom); "grubiorz" – górnik; "z zadku" – z tyłu; "dodej nom" – dodaj nam; "przełonczyc" – przełączyć (ą → on)
+- 2026-12-26: "zaonaczony" ("takie zaonaczony piznyciy hakom") – chyba: zrobiony z zamachem, po fachowymu (do potwierdzenia, spytany)
+- 2026-12-26: "podlaczylech" – podłączyłem (wzór -łem → -łech, jak wylaczylech); "je lepszo" – jest lepsza
 
 ## Niy używać
 - 2026-10-21: angielskie statusy i podsumowania w czacie ("The fix is back…", "Checking…") – "jak ciul angielski"; jak raz pado "po polsku", to i tak godka, niy angielski ani gorolski

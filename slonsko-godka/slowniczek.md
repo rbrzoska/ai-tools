@@ -122,6 +122,8 @@
 - 2026-12-26: "dopicuj" / "dopicować" – dopracuj, zrób na picuś-glancuś ("dopicuj model grubiorza"); "bajery" – ozdoby, efekty ("z szaderami i innymi takiymi bajerami"); "takiymi" – takimi; "bardzi" – bardziej (potwierdzone, jego forma)
 - 2026-12-26: "pudzie" – pójdzie, da się ("pudzie takie co na telefonie?" = czy coś takiego pójdzie na telefonie); "takie co" – coś takiego
 - 2026-12-26: "mobilniok" – telefon komórkowy; "gorść" – garść, zaciśnięta dłoń ("wykrywanie gorści"); "podłazić" (pisoł "podłazi") – podchodzić ("coby nie trza było podłazi do klawiatury"); "jakie menu" – jakieś menu; "zainspiruj se" – zainspiruj się; "na kinekcie" – na Kinekcie
+- 2026-12-26: "dolech" – dałem ("dolech ta sampo siec" = dałem tę samą sieć; -ałem → -ołech, przy "jo" tyż samo "dol"); "sampo" – chyba literówka od "samo" (do potwierdzenia); "koze" – każe ("koze mi sie cofac"); "cofac sie" – cofać się; "puszczosz" – puszczasz ("puszczosz ta gra?"); "z robotom" – z robotą; "uruchmioynio" – uruchomienia (wzór -enia → -yniO/-ynio); "jakbych cchioł" – jakbym chciał; "idzie to?" – da się to?
+- 2026-12-26: "trzaskanie", "szumy", "non stop" – jego słowa na zakłócenia w dźwięku; "kamer tyz ni" – kamera też nie; "nawigaja" – nawigacja (literówka)
 
 ## Niy używać
 - 2026-10-21: angielskie statusy i podsumowania w czacie ("The fix is back…", "Checking…") – "jak ciul angielski"; jak raz pado "po polsku", to i tak godka, niy angielski ani gorolski

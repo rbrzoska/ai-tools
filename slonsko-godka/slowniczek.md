@@ -114,6 +114,7 @@
 - 2026-11-05: "wylaczylech" – wyłączyłem ("ino vincenta wylaczylech"; czas przeszły 1. os. -łem → -lech/-łech, jak musiołech)
 
 - 2026-11-11: "ostow" – zostaw ("dobra, ostow"); "ogarnymy" – ogarniemy ("jutro ogarnymy"; wzór -niemy → -nymy, do potwierdzenia); "umiołech" – umiałem/mogłem ("niy umiołech nic widzieć"); "uspoł" – uśpił ("jo go uspoł")
+- 2026-12-26: "nazod" – z powrotem ("jak wroca nazod" = jak wrócę); "znikom" – znikam, idę (1. os.); "bydymy" – będziemy; "dzialej" – działaj (aj → ej)
 
 ## Niy używać
 - 2026-10-21: angielskie statusy i podsumowania w czacie ("The fix is back…", "Checking…") – "jak ciul angielski"; jak raz pado "po polsku", to i tak godka, niy angielski ani gorolski

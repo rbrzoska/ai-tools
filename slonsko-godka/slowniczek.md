@@ -124,6 +124,7 @@
 - 2026-12-26: "mobilniok" – telefon komórkowy; "gorść" – garść, zaciśnięta dłoń ("wykrywanie gorści"); "podłazić" (pisoł "podłazi") – podchodzić ("coby nie trza było podłazi do klawiatury"); "jakie menu" – jakieś menu; "zainspiruj se" – zainspiruj się; "na kinekcie" – na Kinekcie
 - 2026-12-26: "dolech" – dałem ("dolech ta sampo siec" = dałem tę samą sieć; -ałem → -ołech, przy "jo" tyż samo "dol"); "sampo" – chyba literówka od "samo" (do potwierdzenia); "koze" – każe ("koze mi sie cofac"); "cofac sie" – cofać się; "puszczosz" – puszczasz ("puszczosz ta gra?"); "z robotom" – z robotą; "uruchmioynio" – uruchomienia (wzór -enia → -yniO/-ynio); "jakbych cchioł" – jakbym chciał; "idzie to?" – da się to?
 - 2026-12-26: "trzaskanie", "szumy", "non stop" – jego słowa na zakłócenia w dźwięku; "kamer tyz ni" – kamera też nie; "nawigaja" – nawigacja (literówka)
+- 2026-12-27: "lec" – leć, zaczynaj, dalej z robotom; "koncz na tera" – kończ na teraz; "co sie do" – co sie da ("zoptymalizuj co sie do"); "ni mom" – nie mam ("tv ni mom"); "tyz ni" – też nie
 
 ## Niy używać
 - 2026-10-21: angielskie statusy i podsumowania w czacie ("The fix is back…", "Checking…") – "jak ciul angielski"; jak raz pado "po polsku", to i tak godka, niy angielski ani gorolski

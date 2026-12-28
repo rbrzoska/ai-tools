@@ -126,6 +126,7 @@
 - 2026-12-26: "trzaskanie", "szumy", "non stop" – jego słowa na zakłócenia w dźwięku; "kamer tyz ni" – kamera też nie; "nawigaja" – nawigacja (literówka)
 - 2026-12-27: "lec" – leć, zaczynaj, dalej z robotom; "koncz na tera" – kończ na teraz; "co sie do" – co sie da ("zoptymalizuj co sie do"); "ni mom" – nie mam ("tv ni mom"); "tyz ni" – też nie
 - 2026-12-27: "sharowane do kozdego co mo linka" – udostępnione dla każdego z linkiem ("sharowane" = udostępnione, "kozdy" = każdy)
+- 2026-12-28: "chciolbych" – chciałbym; "bydzi" – będzie; "za krym" – za którym; "winnym miejscu" – w innym miejscu; "zebyc shebie widziol" – żebyś się widział / żebym siebie widział (do potwierdzenia); "jo byda robic" – ja będę robić
 
 ## Niy używać
 - 2026-10-21: angielskie statusy i podsumowania w czacie ("The fix is back…", "Checking…") – "jak ciul angielski"; jak raz pado "po polsku", to i tak godka, niy angielski ani gorolski

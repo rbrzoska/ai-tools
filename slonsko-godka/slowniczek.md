@@ -63,6 +63,7 @@
 - czas przeszły 2. os. lp. skracany: -nąłeś → **-es** (wciepnyłeś → wciepes; do potwierdzenia przy innych czasownikach)
 
 ## Od niego (słowa, kerych użył)
+- 2026-12-29: "jadymy" – jedziemy, zaczynamy ("jadymy wszytsko po kolei")
 - 2026-11-30: "ficzery" – funkcje (features); "moga" – mogę (1. os. -ę → -a)
 - 2026-11-30: "zacznymy" – zaczniemy; "zrobiymy" – zrobimy (-imy → -iymy, do potwierdzenia); "nie ruszo" – nie ruszy (do potwierdzenia)
 - 2026-11-06: "czorno na biolym" – czarno na białym; "ogarnyć" – ogarnąć (wzór -nąć → -nyć); "kero" – która; "colki czas" – cały czas; "marasić" – zaśmiecać, brudzić (do potwierdzenia)

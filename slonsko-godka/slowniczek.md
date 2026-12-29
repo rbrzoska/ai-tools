@@ -128,6 +128,8 @@
 - 2026-12-27: "sharowane do kozdego co mo linka" – udostępnione dla każdego z linkiem ("sharowane" = udostępnione, "kozdy" = każdy)
 - 2026-12-28: "chciolbych" – chciałbym; "bydzi" – będzie; "za krym" – za którym; "winnym miejscu" – w innym miejscu; "zebyc shebie widziol" – żebyś się widział / żebym siebie widział (do potwierdzenia); "jo byda robic" – ja będę robić
 
+- 2026-12-29: "szłoby" (pisoł "szloby") – dałoby się ("szloby wylaczyc" = dałoby się wyłączyć); "bydzie" – będzie (tyż "bydzi"); "do niczygo" – do niczego (potwierdza -ego → -ygo)
+
 ## Niy używać
 - 2026-10-21: angielskie statusy i podsumowania w czacie ("The fix is back…", "Checking…") – "jak ciul angielski"; jak raz pado "po polsku", to i tak godka, niy angielski ani gorolski
 - Litery ō, ŏ, ô, ã, õ.

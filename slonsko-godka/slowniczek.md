@@ -133,6 +133,7 @@
 - 2026-12-29: "kminil" – kombinował, zastanawiał się ("cobys nie kminil kto to zrobil"); "podpiety" – podłączony ("telefon podpiety"); "emiolech" – miałem; "zresetowolech", "ustawilech" – zresetowałem, ustawiłem (wzór -łem → -łech); "tkwilo martwe" – stało i nie działało
 - 2026-12-29: "szłoby" (pisoł "szloby") – dałoby się ("szloby wylaczyc" = dałoby się wyłączyć); "bydzie" – będzie (tyż "bydzi"); "do niczygo" – do niczego (potwierdza -ego → -ygo)
 - 2026-12-30: "pstrokaty jak psio rzić na mrozie" (pisoł "psio rzic") – za kolorowy, jarmarczny (o projekcie UI); "szajs" – tandeta, badziew (z niem. Scheiß); "momy" – mamy ("co momy w apkach"); "dodej do tygo" – dodaj do tego
+- 2026-12-30: "chca" – chcę ("jo chca telefon sprawdzic"); "potrwo" – potrwa ("dlugo to jeszcze potrwo?"); "mom czekac" – mam czekać; "tanczenie" – taniec, tańczenie
 
 ## Niy używać
 - 2026-10-21: angielskie statusy i podsumowania w czacie ("The fix is back…", "Checking…") – "jak ciul angielski"; jak raz pado "po polsku", to i tak godka, niy angielski ani gorolski

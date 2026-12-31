@@ -136,6 +136,8 @@
 - 2026-12-30: "chca" – chcę ("jo chca telefon sprawdzic"); "potrwo" – potrwa ("dlugo to jeszcze potrwo?"); "mom czekac" – mam czekać; "tanczenie" – taniec, tańczenie
 - 2026-12-30: "wybrolech" – wybrałem ("zly tryb wybrolech"); "zastanawio mnie" – zastanawia mnie; "co on bado" – co on bada, mierzy; "wzuynty pod uwaga" – wzięty pod uwagę; "przy noce" – przy nodze
 
+- 2026-12-31: "wciepna" – wrzucę ("jo wciepna piosenki"; 1. os. -nę → -na); "pora tancow" – kilka tańców; "poszukej" – poszukaj; "szloby" – dałoby się
+
 ## Niy używać
 - 2026-10-21: angielskie statusy i podsumowania w czacie ("The fix is back…", "Checking…") – "jak ciul angielski"; jak raz pado "po polsku", to i tak godka, niy angielski ani gorolski
 - Litery ō, ŏ, ô, ã, õ.

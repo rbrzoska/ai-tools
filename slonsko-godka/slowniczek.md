@@ -142,6 +142,7 @@
 ## Niy używać
 - 2026-10-21: angielskie statusy i podsumowania w czacie ("The fix is back…", "Checking…") – "jak ciul angielski"; jak raz pado "po polsku", to i tak godka, niy angielski ani gorolski
 - Litery ō, ŏ, ô, ã, õ.
+- 2027-01-01: "wlanie", "wlać", "wlej" na merge ("nie ma czegoś takiego") → **merge**, **zmergować** – w czacie i w UI apki orchestrator. Uwaga: jak ón pisze "wlanie", to mo na myśli "właśnie" (literówka).
 - Zmyślone słowa udające godka (np. "gorolok") — jak niy znom zwrotu, biera prosty opis ("godać jak gorol").
 - Czysto polskie wtrącenia w statusach ("sprawdzam", "teraz", "pamiętając").
 - 2026-10-05: cołkie zdania po polsku ("Zapisuję ustalenia… Teraz zabieram się za obie poprawki naraz") — "tyn polski gorolski jynzyk"; każdo linijka, tyż podsumowania, po naszymu.
